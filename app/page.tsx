@@ -1,3 +1,6 @@
+// Alexa Montilla 
+//Self Gemini AI & learn feature only
+
 // "use client" tells Next.js this component runs interactively in the browser
 // so we can use React hooks like useState and handle button clicks/form inputs.
 "use client";

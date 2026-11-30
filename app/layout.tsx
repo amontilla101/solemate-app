@@ -1,4 +1,7 @@
+//Alexa Montilla 
+//Self Gemini AI & learn feature only
 import type { Metadata } from "next";
+
 // Import Google Fonts directly through Next.js's built-in font optimizer.
 // This loads Neuton and Montserrat automatically without layout shift.
 import { Neuton, Montserrat } from "next/font/google";
