@@ -4,7 +4,7 @@
 > SoleMate is a simple repair-tracking website and SMS reminder tool that helps a Bronx shoe repair shop owner and his wife replace lost paper tickets and manual phone calls with digital receipts and automatic pickup alerts.
 > 
 
-**Partner:** Shoe maker business at the Bronx · **Partner's role:** Owner/shoe maker · **Team:** Alexa Montilla (myself) · **Course:** CMP 464/343 Product 2 · **Last updated:** November 28, 2026 · **Live demo:** [deployment URL, video link, or "see Demo section"]
+**Partner:** Shoe maker business at the Bronx · **Partner's role:** Owner/shoe maker · **Team:** Alexa Montilla (myself) · **Course:** CMP 464/343 Product 2 · **Last updated:** November 28, 2026 · **Live demo:** URL: https://pt0lftsr-3000.use.devtunnels.ms/ 
 
 ---
 
